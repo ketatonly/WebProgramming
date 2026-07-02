@@ -1,0 +1,72 @@
+body {
+  background: #E0E4EB;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh; 
+  margin: 0;
+  font-family: 'Roboto';
+}
+
+.table {
+  background: white;
+  width: 686px;
+  height: 424px;
+  padding: 15px 0px 15px 27px;
+}
+
+.table th {
+    text-align: left;
+}
+
+
+
+
+.table thead {
+    position: relative;
+    font-weight: 500;
+    font-style: medium;
+    font-size: 16px;
+    line-height: 20px;
+    color: #8F97A3;
+    margin-bottom: 15px;
+}
+
+.table tbody {
+  font-weight: 300;
+    font-style: light;
+    font-size: 16px;
+    line-height: 20px;
+    color: #454B54;
+}
+
+.table thead::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 2px;
+    background-color: #dee2e6;
+}
+
+
+.table thead tr th {
+  padding-bottom: 15px;
+}
+
+
+.table th:nth-child(4) img,
+.table td:nth-child(4) img {
+    margin-right: -10px;
+}
+
+.table th:nth-child(3) img,
+.table td:nth-child(3) img {
+    padding-right: 8px;
+}
+
+.table th:nth-child(2),
+.table td:nth-child(2) {
+    padding-right: 20px;
+}

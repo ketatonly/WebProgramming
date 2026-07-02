@@ -1,0 +1,74 @@
+*{
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+    outline: none;
+    font-family: "alien";
+}
+@font-face {
+    font-family: "alien";
+    src: url(src/beqa.otf);
+}
+body{
+    background: url(src/back.svg) no-repeat center center;
+    background-color: #27262C;
+    height:100vh;
+    background-size:cover;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+form{
+    width: 530px;
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+}
+form h1 {
+    margin-bottom:70px;
+    font-size: 60px;
+    letter-spacing: 10px;
+    color: white;
+
+}
+
+form input, button{
+    background-color: transparent;
+    height: 50px;
+    border: none;
+    color: white;
+    font-size:15px ;
+}
+form input::placeholder{
+    color: #999999;
+    letter-spacing: 2px;
+}
+
+form input{
+    border-bottom:2px solid white;
+}
+
+form button{
+    position: relative;
+    color: white;
+    transition:0.3s;
+    border: 1px solid #4044ED;
+}
+
+
+form button:hover::after{
+    width: 100%;
+}
+form button::after{
+    transition: 0.4s;
+    top: 0;
+    content: "";
+    display: block;
+    width: 0%;
+    z-index: -1;
+    height: 100%;
+    background: black;
+    position: absolute;
+}

@@ -1,0 +1,147 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #051139;
+}
+
+
+
+.services{
+    display: flex;
+    height: fit-content;
+    margin: 0 auto;
+    width: 1200px;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 70px;
+    margin-top: 100px;
+}
+
+.services div{
+    width: calc(100% / 3 - 70px);
+    height: 200px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    max-width: 250px;
+}
+
+.services div h3 {
+    font-weight: 600;
+    font-size: 24px; ;
+    color: white;
+    font-family: 'ClashDisplay-Semibold';
+
+}
+
+.services div p {
+    text-align: center;
+    color: #FFFFFFB2;
+    font-family: 'Open Sans';
+    font-size: 16px;
+    letter-spacing: -0.5px;
+    font-weight: 600;
+}
+
+.services div img {
+    width: 80px;
+}
+
+
+
+
+
+section {
+    padding-bottom: 140px;
+}
+
+
+.stats {
+    display: flex;
+    width: 100%;
+}
+
+.stats > div {
+    flex: 1;
+    min-width: 0;
+}
+
+.benefits {
+    display: flex;
+    padding-top: 15px;
+    padding-right: 15px;
+}
+
+.stats div h2 {
+    color: white;
+    font-weight: 600;
+    font-style: semibold;
+    font-size: 44px;
+    line-height: 130%;
+    letter-spacing: 1px;
+    max-width: 650px;
+    padding-bottom: 15px;
+    font-family:'ClashDisplay-Semibold';
+}
+.stats div h3 {
+    color: white;
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 125%;
+}
+.stats div p {
+    color: #FFFFFFBF;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 160%;
+    letter-spacing: 1px;
+    font-family: 'Poppins';
+}
+
+.stats div img {
+    padding-right: 15px;
+    object-fit: contain;
+}
+
+
+.cont {
+    padding-top: 60px;
+}
+
+.benefits div {
+    max-width: 500px;
+}
+
+
+.images {
+    display: flex;
+    position: relative;
+    justify-content: center;
+}
+
+#deImg {
+    position: absolute;
+    top: 150px;
+    left: 90px;
+    z-index: 1;
+}
+
+#main {
+    z-index: 10;
+}
+
+#img2 {
+    position: absolute;
+    top: 495px;
+    right: 10px;
+    z-index: 11;
+}
+
